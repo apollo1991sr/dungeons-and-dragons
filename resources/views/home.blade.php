@@ -40,6 +40,11 @@
                 </span>
             </a>
 
+            <a href="{{ route('reference') }}" class="home-card">
+                <span class="home-card__title">CSS-класи та іконки</span>
+                <span class="home-card__text">Пошук і приклади використання в HTML</span>
+            </a>
+
         </div>
 
     </main>

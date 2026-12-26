@@ -2,10 +2,12 @@
 
 use App\Http\Controllers\ItemController;
 use App\Http\Controllers\ItemPrintController;
+use App\Http\Controllers\ReferenceController;
 use App\Http\Controllers\SpellController;
 use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'home')->name('home');
+Route::get('/reference', ReferenceController::class)->name('reference');
 
 Route::get('/spells', [SpellController::class, 'index'])
     ->name('spells.index');
